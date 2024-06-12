@@ -2,9 +2,9 @@
 
 **Teste**
 
-* - abc
-* - def
-* - ghi
+*abc
+*def
+*ghi
 
 `caixa
 de código 123456 {
